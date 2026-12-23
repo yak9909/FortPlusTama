@@ -1,0 +1,792 @@
+Mods: {
+	FortPlusTama: {
+		Items: {
+			DesignItem: {
+				DisplayName: 要塞デザイン
+				Tooltip:
+					'''
+					守備隊員や要塞壁を選ぶメニューを開きます。
+					左クリックで、選んだ守備隊員を配置します。
+					続けて、向けたい方向をもう一度左クリックすると、向きが決まります。
+					Shiftを押している間は、45度刻みになります。右クリックなら、配置をやめます。
+					配置した守備隊員を左クリックすると、向きを決め直せます。
+					右クリックで、メニューを開閉します。配置した守備隊員の上なら、片付けます。
+					Ctrlを押しながら配置した物を掴むと、コピーして、離した所に配置します。
+					メニューは、ボタンのない所を掴むと動かせます。
+					'''
+			}
+
+			YumiItem: {
+				DisplayName: 弓玉
+				Tooltip:
+					'''
+					弓で攻撃します。
+					それほど強くないですが、数で勝負できます。
+					HP: 10
+					'''
+			}
+
+			GunItem: {
+				DisplayName: 銃玉
+				Tooltip:
+					'''
+					銃で攻撃します。
+					３点バーストでの銃撃は射程、攻撃ともに頼りになります。
+					HP: 10
+					'''
+			}
+
+			KenItem: {
+				DisplayName: 剣玉
+				Tooltip:
+					'''
+					剣を振り回します。
+					剣閃は近距離を広くカバーする隙の少ない攻撃です。
+					HP: 30
+					'''
+			}
+
+			TateItem: {
+				DisplayName: 盾玉
+				Tooltip:
+					'''
+					盾で防御します。
+					攻撃能力は持ちませんが前方に対して高い防御力を持ちます。
+					HP: 30
+					'''
+			}
+
+			BakuItem: {
+				DisplayName: 爆玉
+				Tooltip:
+					'''
+					爆弾を投げます。
+					射程が短く、迎撃されやすいですが爆風は強力で相殺能力にも優れます。
+					HP: 10
+					'''
+			}
+
+			MaItem: {
+				DisplayName: 魔玉
+				Tooltip:
+					'''
+					貫通性のある魔法を放ちます。
+					攻撃間隔はかなり長めですが、そのぶん高い攻撃力を持っています。
+					HP: 10
+					'''
+			}
+
+			DokyuItem: {
+				DisplayName: 弩玉
+				Tooltip:
+					'''
+					弩弓で攻撃します。
+					通常の弓より勢いが強いので遠距離戦に適してします。
+					HP: 10
+					'''
+			}
+
+			YariItem: {
+				DisplayName: 槍玉
+				Tooltip:
+					'''
+					槍を突き刺します。
+					攻撃は前方に対してのみですが、その分強力な攻撃です。
+					HP: 30
+					'''
+			}
+
+			HouItem: {
+				DisplayName: 砲玉
+				Tooltip:
+					'''
+					大砲で攻撃します。
+					弾速が遅く、着弾まで時間がかかりますが、高い火力を持ちます。
+					HP: 10
+					'''
+			}
+
+			NagiItem: {
+				DisplayName: 薙玉
+				Tooltip:
+					'''
+					薙刀を振り回します。
+					攻撃間隔は若干遅めですが、薙刀の攻撃は全方位をカバーします。
+					HP: 30
+					'''
+			}
+
+			HaneItem: {
+				DisplayName: 跳玉
+				Tooltip:
+					'''
+					バウンドガンで攻撃します。
+					弾が壁や地面で跳ね返るので、様々な方向からの攻撃を可能とします。
+					HP: 10
+					'''
+			}
+
+			RetsuItem: {
+				DisplayName: 裂玉
+				Tooltip:
+					'''
+					分散グレネードを投げます。
+					空中で分裂して子弾をばらまく攻撃は命中率に優れています。
+					HP: 10
+					'''
+			}
+
+			SanItem: {
+				DisplayName: 散玉
+				Tooltip:
+					'''
+					ショットガンで攻撃します。
+					射程が短く、攻撃間隔も長めですが散弾が広範囲を攻撃します。
+					HP: 10
+					'''
+			}
+
+			NeraiItem: {
+				DisplayName: 狙玉
+				Tooltip:
+					'''
+					スナイパーライフルで攻撃します。
+					攻撃間隔は長めですが、相殺されずに遠くの敵を狙撃します。
+					HP: 10
+					'''
+			}
+
+			UkiItem: {
+				DisplayName: 浮玉
+				Tooltip:
+					'''
+					浮遊機雷を飛ばします。
+					非常にゆっくりした攻撃ですが、迎撃に耐性があり、爆風も強力です。
+					HP: 10
+					'''
+			}
+
+			MichibikiItem: {
+				DisplayName: 導玉
+				Tooltip:
+					'''
+					ホーミングミサイルを発射します。
+					攻撃間隔が遅く、迎撃もされやすいですが敵を自動追尾します。
+					HP: 10
+					'''
+			}
+
+			TsukuroiItem: {
+				DisplayName: 繕玉
+				Tooltip:
+					'''
+					トンカチであなたを治療します。
+					攻撃能力は持ちませんが、木製の箱もキッチリ修理してくれます。
+					HP: 10
+					'''
+			}
+
+			IyashiItem: {
+				DisplayName: 癒玉
+				Tooltip:
+					'''
+					注射で守備隊員を治療します。
+					攻撃能力は持ちませんが、傷付いた守備隊員を優しく癒してくれます。
+					HP: 10
+					'''
+			}
+
+			KabeItem: {
+				DisplayName: 壁玉
+				Tooltip:
+					'''
+					防御魔法を使用します。
+					攻撃能力は持ちませんが、一定間隔で周囲にバリアーを張ります。
+					HP: 20
+					'''
+			}
+
+			TobiItem: {
+				DisplayName: 飛玉
+				Tooltip:
+					'''
+					ミニ爆撃機を飛ばします。
+					上空から真下へ絨毯爆撃を行うミニチュアの爆撃機を飛ばします。
+					HP: 10
+					'''
+			}
+
+			SenItem: {
+				DisplayName: 戦玉
+				Tooltip:
+					'''
+					ミニ戦車を発進させます。
+					地上から砲撃を行うミニチュアの戦車を発進させます。
+					HP: 10
+					'''
+			}
+
+			KiItem: {
+				DisplayName: 機玉
+				Tooltip:
+					'''
+					ガトリングガンで攻撃します。
+					攻撃間隔は非常に長いですが、機銃の連射はかなり強力です。
+					HP: 10
+					'''
+			}
+
+			HenItem: {
+				DisplayName: 変玉
+				Tooltip:
+					'''
+					魔法のシルクハットからかわいがっているペットを放ちます。
+					攻撃内容はペット次第・・・・。
+					HP: 10
+					'''
+			}
+
+			KaiItem: {
+				DisplayName: 界玉
+				Tooltip:
+					'''
+					結界魔法を使用します。
+					２体以上配置する事で、お互いの間に結界を張る事ができます。
+					HP: 20
+					'''
+			}
+
+			HoneItem: {
+				DisplayName: 骨玉
+				Tooltip:
+					'''
+					爪で攻撃します。
+					めちゃくちゃ弱いですが、大量に配置できます。
+					HP: 10
+					'''
+			}
+
+			GekiItem: {
+				DisplayName: 撃玉
+				Tooltip:
+					'''
+					バズーカ砲で攻撃します。
+					高速で直進するロケット弾はシンプルですが強力な攻撃です。
+					HP: 10
+					'''
+			}
+
+			DanItem: {
+				DisplayName: 弾玉
+				Tooltip:
+					'''
+					バウンドボールを投げます。
+					ボールはなかなか頑丈で、地面にぶつかるとバウンドします。
+					HP: 10
+					'''
+			}
+
+			SeiItem: {
+				DisplayName: 聖玉
+				Tooltip:
+					'''
+					蘇生魔法を使用します。
+					聖なる魔法の力で、最後にやられた守備隊員を復活させます。
+					HP: 10
+					'''
+			}
+
+			NinItem: {
+				DisplayName: 忍玉
+				Tooltip:
+					'''
+					手裏剣を投げます。
+					手裏剣は遠くまで飛ぶとワープして、敵を後ろから襲います。
+					HP: 10
+					'''
+			}
+
+			SyouItem: {
+				DisplayName: 障玉
+				Tooltip:
+					'''
+					防御障壁を描きます。
+					防御障壁は前方の空中に固定され、一定時間敵の攻撃を防ぎます。
+					HP: 10
+					'''
+			}
+
+			HanaItem: {
+				DisplayName: 花玉
+				Tooltip:
+					'''
+					花火筒で攻撃します。
+					広範囲に火の粉を飛ばし攻撃します。
+					見た目も華やかです。
+					HP: 10
+					'''
+			}
+
+			HanItem: {
+				DisplayName: 反玉
+				Tooltip:
+					'''
+					反射魔法を使用します。
+					攻撃能力は持ちませんが、自分の真正面からくる敵の攻撃を反射します。
+					HP: 15
+					'''
+			}
+
+			PushItem: {
+				DisplayName: 押玉
+				Tooltip:
+					'''
+					メガホンから衝撃波を飛ばします。
+					衝撃波が命中した敵の位置がちょっとだけズレます。
+					HP: 10
+					'''
+			}
+
+			GeiItem: {
+				DisplayName: 迎玉
+				Tooltip:
+					'''
+					迎撃用誘導レーザーを使用します。
+					攻撃能力は持ちませんが、自分の前方からくる敵の攻撃を迎撃します。
+					HP: 15
+					'''
+			}
+
+			NieItem: {
+				DisplayName: 贄玉
+				Tooltip:
+					'''
+					身代わりになります。
+					あなたが受ける大ダメージや命にかかわる攻撃を引き受けてくれます。
+					かわいそう・・・。
+					HP: 30
+					'''
+			}
+
+			MatoItem: {
+				DisplayName: 的玉
+				Tooltip:
+					'''
+					おとりになります。
+					敵の攻撃を自分に引きつける事ができます。
+					かわいそう・・・。
+					HP: 30
+					'''
+			}
+
+			TuiItem: {
+				DisplayName: 墜玉
+				Tooltip:
+					'''
+					ミニ対空ミサイル車を発進させます。
+					上空へ対空攻撃を行うミニチュアの対空ミサイル車を発進させます。
+					HP: 10
+					'''
+			}
+
+			HakoItem: {
+				DisplayName: 箱玉
+				Tooltip:
+					'''
+					箱を組み立てます。
+					自分の前の空間に何も無い場合、防御壁になる木製の箱を組み立てます。
+					HP: 15
+					'''
+			}
+
+			YamiItem: {
+				DisplayName: 闇玉
+				Tooltip:
+					'''
+					骨玉を召喚します。
+					召喚された骨玉は敵に向かって突撃していきます。
+					HP: 10
+					'''
+			}
+
+			SenkaiItem: {
+				DisplayName: 旋玉
+				Tooltip:
+					'''
+					ミニ戦闘ヘリを飛ばします。
+					上空から地上へ機銃攻撃を行うミニチュアの戦闘ヘリを飛ばします。
+					HP: 10
+					'''
+			}
+
+			SaiItem: {
+				DisplayName: 采玉
+				Tooltip:
+					'''
+					軍配で指揮をとります。
+					敵から離れた味方の守備隊員を動かす事ができます。
+					HP: 15
+					'''
+			}
+
+			Ki48Item: {
+				DisplayName: 騎玉
+				Tooltip:
+					'''
+					盾で身を守りつつ、騎士剣を振り回します。
+					耐久力も高く、高い接近戦能力を持ちます。
+					HP: 50
+					'''
+			}
+
+			KakuItem: {
+				DisplayName: 核玉
+				Tooltip:
+					'''
+					核ミサイルを投げつけます。
+					かなり打ち落とされやすいですが、着弾時の爆発はすさまじい威力です。
+					HP: 10
+					'''
+			}
+
+			SyaItem: {
+				DisplayName: 射玉
+				Tooltip:
+					'''
+					対戦車ライフルで攻撃します。
+					相殺されず、火力も高い攻撃はとても強力です。
+					HP: 10
+					'''
+			}
+
+			HoshiItem: {
+				DisplayName: 星玉
+				Tooltip:
+					'''
+					軍事衛星で攻撃します。
+					レーザーポインタで衛星に攻撃ポイントを指示し、軌道上から攻撃を加えます。
+					HP: 10
+					'''
+			}
+
+			KonItem: {
+				DisplayName: 梱玉
+				Tooltip:
+					'''
+					コンテナミサイルで攻撃します。
+					敵を個別に狙う、複数の小型ミサイルに分散します。
+					HP: 10
+					'''
+			}
+
+			KanItem: {
+				DisplayName: 貫玉
+				Tooltip:
+					'''
+					プラズマライフルで攻撃します。
+					貫通力が非常に高い強力な攻撃です。
+					HP: 10
+					'''
+			}
+
+			SaItem: {
+				DisplayName: 査玉
+				Tooltip:
+					'''
+					追尾能力を持った魔法弾を放ちます。
+					敵の攻撃を感知して曲がります。
+					HP: 10
+					'''
+			}
+
+			WoodWallItem: {
+				DisplayName: 木の要塞壁
+				Tooltip:
+					'''
+					木製の要塞壁です。
+					防御壁にも足場にもなります。
+					木製でお安いぶん耐久力は低めです。
+					HP: 35
+					'''
+			}
+
+			StoneWallItem: {
+				DisplayName: 石の要塞壁
+				Tooltip:
+					'''
+					石製の要塞壁です。
+					防御壁にも足場にもなります。
+					値段が高いぶん耐久力は高めです。
+					HP: 75
+					'''
+			}
+
+			PaperWallItem: {
+				DisplayName: 紙の要塞壁
+				Tooltip:
+					'''
+					紙製の要塞壁です。
+					防御壁にも足場にもなります。
+					紙なので一撃ですが、とにかく安いです。
+					HP: 1
+					'''
+			}
+
+			IronWallItem: {
+				DisplayName: 鉄の要塞壁
+				Tooltip:
+					'''
+					鉄製の要塞壁です。
+					防御壁にも足場にもなります。
+					最高クラスの耐久力を持ちます。
+					HP: 150
+					'''
+			}
+
+			SwingWideItem: {
+				DisplayName: スイング要塞壁（広）
+				Tooltip:
+					'''
+					特殊な要塞壁です。
+					防御壁にも足場にもなります。
+					上に載せた守備隊員の向きを広い範囲で変えます。
+					HP: 35
+					'''
+			}
+
+			SwingNarrowItem: {
+				DisplayName: スイング要塞壁（狭）
+				Tooltip:
+					'''
+					特殊な要塞壁です。
+					防御壁にも足場にもなります。
+					上に載せた守備隊員の向きを狭い範囲で変えます。
+					HP: 35
+					'''
+			}
+
+			TargetWallItem: {
+				DisplayName: ターゲッティング要塞壁
+				Tooltip:
+					'''
+					特殊な要塞壁です。
+					防御壁にも足場にもなります。
+					上に載せた守備隊員に狙撃能力を与えます。
+					HP: 50
+					'''
+			}
+
+			ElevatorItem: {
+				DisplayName: エレベータ要塞壁
+				Tooltip:
+					'''
+					特殊な要塞壁です。
+					防御壁にも足場にもなります。
+					ひたすら上下移動を繰り返します。
+					HP: 75
+					'''
+			}
+
+		}
+
+		Projectiles: {
+			Yumi.DisplayName: 弓玉
+			Gun.DisplayName: 銃玉
+			Ken.DisplayName: 剣玉
+			Tate.DisplayName: 盾玉
+			Baku.DisplayName: 爆玉
+			Ma.DisplayName: 魔玉
+			Dokyu.DisplayName: 弩玉
+			Yari.DisplayName: 槍玉
+			Hou.DisplayName: 砲玉
+			Nagi.DisplayName: 薙玉
+			Hane.DisplayName: 跳玉
+			Retsu.DisplayName: 裂玉
+			San.DisplayName: 散玉
+			Nerai.DisplayName: 狙玉
+			Uki.DisplayName: 浮玉
+			Michibiki.DisplayName: 導玉
+			Tsukuroi.DisplayName: 繕玉
+			Iyashi.DisplayName: 癒玉
+			Kabe.DisplayName: 壁玉
+			Tobi.DisplayName: 飛玉
+			Sen.DisplayName: 戦玉
+			Ki.DisplayName: 機玉
+			Hen.DisplayName: 変玉
+			Kai.DisplayName: 界玉
+			Hone.DisplayName: 骨玉
+			Geki.DisplayName: 撃玉
+			Dan.DisplayName: 弾玉
+			Sei.DisplayName: 聖玉
+			Nin.DisplayName: 忍玉
+			Syou.DisplayName: 障玉
+			Hana.DisplayName: 花玉
+			Han.DisplayName: 反玉
+			Push.DisplayName: 押玉
+			Gei.DisplayName: 迎玉
+			Nie.DisplayName: 贄玉
+			Mato.DisplayName: 的玉
+			Tui.DisplayName: 墜玉
+			Hako.DisplayName: 箱玉
+			Yami.DisplayName: 闇玉
+			Senkai.DisplayName: 旋玉
+			Sai.DisplayName: 采玉
+			Ki48.DisplayName: 騎玉
+			Kaku.DisplayName: 核玉
+			Sya.DisplayName: 射玉
+			Hoshi.DisplayName: 星玉
+			Kon.DisplayName: 梱玉
+			Kan.DisplayName: 貫玉
+			Sa.DisplayName: 査玉
+			WoodWall.DisplayName: 木の要塞壁
+			StoneWall.DisplayName: 石の要塞壁
+			PaperWall.DisplayName: 紙の要塞壁
+			IronWall.DisplayName: 鉄の要塞壁
+			SwingWide.DisplayName: スイング要塞壁（広）
+			SwingNarrow.DisplayName: スイング要塞壁（狭）
+			TargetWall.DisplayName: ターゲッティング要塞壁
+			Elevator.DisplayName: エレベータ要塞壁
+			Explosion.DisplayName: 爆発
+			Melee.DisplayName: 斬撃
+			HealZone.DisplayName: 回復
+			Arrow.DisplayName: 矢
+			HeavyArrow.DisplayName: 太矢
+			Bullet.DisplayName: 銃弾
+			MinigunBullet.DisplayName: 機銃弾
+			Pellet.DisplayName: 散弾
+			Bolt.DisplayName: 雷
+			Bomb.DisplayName: 爆弾
+			PlaneBomb.DisplayName: 投下爆弾
+			CannonBall.DisplayName: 砲弾
+			TankShell.DisplayName: 戦車砲弾
+			Bouncer.DisplayName: 跳弾
+			Splitter.DisplayName: 分裂弾
+			BigBall.DisplayName: 大玉
+			Shuriken.DisplayName: 手裏剣
+			Piercer.DisplayName: 光の刃
+			PushWave.DisplayName: 音波
+			Firework.DisplayName: 花火
+			Spark.DisplayName: 火の粉
+			Reflected.DisplayName: 打ち返した弾
+			Bazooka.DisplayName: ロケット弾
+			HomingMissile.DisplayName: 誘導ミサイル
+			TruckMissile.DisplayName: ミサイル
+			ContainerMissile.DisplayName: 小型ミサイル
+			Container.DisplayName: コンテナ
+			Nuke.DisplayName: 核ミサイル
+			MagicBeam.DisplayName: ビーム
+			StarAim.DisplayName: 照準
+			StarBeam.DisplayName: 衛星砲
+			SearchLaser.DisplayName: 追尾レーザー
+			Kekkai.DisplayName: 結界
+			Plane.DisplayName: 飛行機
+			Heli.DisplayName: ヘリコプター
+			Tank.DisplayName: 戦車
+			Truck.DisplayName: ミサイル車両
+			Kaminari.DisplayName: カミナリ
+			Katai.DisplayName: カタイ
+			Togatta.DisplayName: トガッタ
+			Yowai.DisplayName: ヨワイ
+			FloatingBarrier.DisplayName: 障壁
+			Box.DisplayName: 箱
+			StarShield.DisplayName: 星の盾
+			HolyCross.DisplayName: 復活の光
+			Floater.DisplayName: 機雷
+			HoneServant.DisplayName: 骨玉
+		}
+
+		Buffs: {
+			NieDebuff: {
+				DisplayName: 贄の代償
+				Description: やられた贄玉が、Sentry枠を{0}取り続けています。かわいそう・・・。
+			}
+		}
+
+		Configs: {
+			TamaConfig: {
+				DisplayName: サーバー設定
+
+				Headers: {
+					Slots: 枠
+					Nie: 贄玉
+					Unlock: 玉の解禁
+					Battle: 戦い
+				}
+
+				BallSlots: {
+					Label: 玉1体に必要なSentry枠
+					Tooltip: 0.1なら、1枠につき10体まで置けます。0なら、枠を使いません
+				}
+
+				WallSlots: {
+					Label: 要塞壁1個に必要なSentry枠
+					Tooltip: 0.05なら、1枠につき20個まで置けます。0なら、枠を使いません
+				}
+
+				NieDebuffOn: {
+					Label: 贄玉が倒された後のデバフ
+					Tooltip: オンにすると、倒された贄玉がしばらくSentry枠を取り続けます
+				}
+
+				NieMinutes: {
+					Label: 贄玉のデバフの長さ（分）
+					Tooltip: 次に倒された贄玉から変わります
+				}
+
+				NieSlots: {
+					Label: 倒された贄玉1体が取り続ける枠
+					Tooltip: 0なら、デバフは付きません
+				}
+
+				UnlockByBoss: {
+					Label: ボスを倒すと玉が解禁される
+					Tooltip: オンにすると、まだ倒していないボスを倒すたびに、原作の順番で玉が解禁されます。オフにすると、すべての玉を最初から使えます
+				}
+
+				StagesPerBoss: {
+					Label: ボス1体で進む解禁の段階
+					Tooltip: 原作の解禁は全部で15段階です。大きくするほど早く解禁されます
+				}
+
+				StartStage: {
+					Label: 最初から解禁されている段階
+					Tooltip: 0なら、原作で最初から使える玉だけです
+				}
+
+				BallsTakeDamage: {
+					Label: 玉と要塞壁がダメージを受ける
+					Tooltip: オンにすると、玉や要塞壁が敵や敵弾に触れたときにHPが減り、0になると倒されます
+				}
+
+				DamageMultiplier: {
+					Label: 玉の威力の倍率
+					Tooltip: ""
+				}
+			}
+
+			TamaClientConfig: {
+				DisplayName: クライアント設定
+
+				Headers.Sound: 音
+
+				Volume: {
+					Label: 効果音の音量
+					Tooltip: ""
+				}
+			}
+		}
+
+		Common: {
+			SlotCost: Sentry枠を{0}使います。（1枠につき{1}体まで）
+			SlotFree: Sentry枠を使いません。（何体でも置けます）
+			Aim: 左クリックで配置し、もう一度左クリックで向きを決めます。
+			Copy: Ctrlを押しながら配置した物を掴むと、コピーできます。
+			NieCost: やられると{0}分間、Sentry枠を{1}取り続けます。
+			NeedUnlock: ボスを倒して玉を解禁する
+			NeedBoss: "使用制限中です。まだ倒していないボスを、あと{0}体倒すと使用できます。"
+			Unlocked: "使用できる守備隊員が増えました。 {0}"
+			Recall: 右クリックで、この種類の守備隊員をすべて片付けます。
+			EvilBar: 邪悪なインゴット
+		}
+	}
+}

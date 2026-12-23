@@ -1,0 +1,14 @@
+# 公開するのは MOD 本体・変換スクリプト・自動試験だけ。原作の本体や取り出したデータは含めない
+/*
+!/.gitignore
+!/README.md
+!/FortPlusTama/
+!/analysis/
+/analysis/*
+!/analysis/tools/
+!/analysis/selftest/
+bin/
+obj/
+.vs/
+__pycache__/
+*.tmod

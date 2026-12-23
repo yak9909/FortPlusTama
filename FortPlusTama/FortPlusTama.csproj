@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- tModLoader の場所が違う場合は TMLPath を変える -->
+  <PropertyGroup>
+    <TMLPath Condition="'$(TMLPath)' == ''">E:\SteamLibrary\steamapps\common\tModLoader</TMLPath>
+  </PropertyGroup>
+  <Import Project="$(TMLPath)\tMLMod.targets" />
+  <PropertyGroup>
+    <AssemblyName>FortPlusTama</AssemblyName>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+</Project>

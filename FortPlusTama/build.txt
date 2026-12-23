@@ -1,0 +1,4 @@
+displayName = FORT_PLUSの玉
+author = yakuruto
+version = 1.0.0
+buildIgnore = *.csproj, *.user, global.json, obj\*, bin\*, .vs\*, .vscode\*
